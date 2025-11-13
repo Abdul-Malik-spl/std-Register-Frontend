@@ -1,0 +1,120 @@
+.adminLogPage{
+    height: 100vh;
+    width: 100vw;
+    background-color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.AdminLogBlock{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+   
+    
+}
+.AdminLogInput{
+    padding: 10px;
+    
+    border: none;
+    outline: none;
+   width: 100%;
+   border-bottom: 1px solid;
+}
+.adminLogInput:focus{
+    box-shadow: 0 0 5px 2px #00ff0040;
+}
+.AdminLogBlock label{
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: black;
+}
+.adminLogPage h3{
+ 
+   color: white;
+   font-family: var(--style2);
+    /* background-color: red; */
+}
+.adminLogPage button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #001d6a;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+.adminLogPage button:hover{
+    background-color:#052ea0;
+}
+.adminLogPage form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.adminLogPage form button{
+    margin-top: 20px;
+}
+@property --angle{
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: -90deg;
+}
+.adminLogForm{
+   border-radius: 10px;
+    /* background-color: white; */
+  width: 500px;
+  height: 400px;
+  
+    position: relative;
+    min-width: 250px;
+    padding: 30px;
+    z-index: 100;
+    background: conic-gradient(from var(--angle),
+  #c81207 0deg 90deg,
+  #078543 90deg 180deg,
+  #e79e11 180deg 270deg,
+  #1c59bc 270deg 360deg
+  
+ 
+);
+
+animation: colorrot 5s linear infinite;
+}
+.adminLogForm::before{
+    filter: blur(4px);
+     border-radius: 10px;
+    content: "";
+    position: absolute;
+ background-color: white;
+     width: 94%;
+     height: 94%;
+    display: block;
+    padding: 10px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+     z-index: -1;
+}
+
+@keyframes colorrot{
+    0%{
+--angle:0deg
+    }100%{
+--angle:360deg
+    }
+}
+@media(max-width:500px){
+    .adminLogForm{
+        height: 300px;
+        width: 250px;
+    }
+    .adminLogForm::before{
+        height: 90%;
+        width: 90%;
+    }
+    
+}
