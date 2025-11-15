@@ -1,8 +1,9 @@
 .AdminPage{
     height: 100%;
     width: 100%;
+    background-image: url('../Image/bgunwanted2.png');
 }
-.AdminPage{
+.studentDetails{
     width: 90%;
     margin: 0 auto;
 }
@@ -14,13 +15,58 @@
 .corseShow{
     height: 200px;
     width: 200px;
-    border: 1px solid ;
+    border: 1px solid white ;
     border-radius: 10px;
+        position: relative;
 }
 .coursebox{
-    border-bottom: 1px solid;
+    border-bottom: 1px solid white;
     height: 30px;
     display: flex;
     align-items: center;
     justify-content: center;
+    color: white;
+
+}
+.corseShow::before{
+    content: "List Of Course Showing Now";
+    position: absolute;
+    top: -18px;
+text-align: center;
+ /* background-color: red; */
+    display: block;
+    width: 100%;
+    height: 20px;
+    color: white;
+    font-family: var(--style1);
+    font-size: small
+}
+.addCourseTxtSec{
+    /* background-color: red; */
+    height: 200px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.coursCollectItem{
+    background-color: var(--yellow);
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 700;
+    margin-right: 5px;
+  
+}
+.addCourseTxtSec input{
+    padding: 10px;
+    border-radius: 10px;
+    /* font-weight: 500; */
+}
+.addCourseTxtSec button{
+padding: 5px;
+border-radius: 10px;
+ font-weight: 500;
+}
+.corsecollectionlistshow{
+    
 }
